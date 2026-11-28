@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">CAPKIDI</string>
+    <string name="home_subtitle">Your AI Assistant</string>
+    <string name="btn_open_assistant">Open Assistant</string>
+    <string name="btn_settings">Settings</string>
+    <string name="state_idle">IDLE</string>
+    <string name="state_listening">LISTENING</string>
+    <string name="state_thinking">THINKING</string>
+    <string name="state_speaking">SPEAKING</string>
+    <string name="state_error">ERROR</string>
+    <string name="orb_state_selector_label">ORB STATE SIMULATOR</string>
+    <string name="orb_hint_interactions">Tap orb to cycle state • Long press to trigger Listening</string>
+    <string name="floating_foundation_title">Floating Assistant Overlay</string>
+    <string name="floating_permission_granted">Overlay Permission Granted • Ready to float above apps</string>
+    <string name="floating_permission_missing">Overlay Permission Required to display CAPKIDI over other apps</string>
+    <string name="btn_grant_overlay">Grant Permission</string>
+    <string name="btn_start_floating_preview">Launch Floating Orb</string>
+    <string name="btn_stop_floating_preview">Stop Floating Orb</string>
+    <string name="settings_title">Settings</string>
+    <string name="section_ai_models">AI MODELS</string>
+    <string name="section_voice">VOICE</string>
+    <string name="section_providers">PROVIDERS</string>
+    <string name="section_permissions">PERMISSIONS</string>
+    <string name="section_memory">MEMORY</string>
+    <string name="section_privacy">PRIVACY</string>
+</resources>

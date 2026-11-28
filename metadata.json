@@ -1,0 +1,6 @@
+{
+  "name": "CAPKIDI",
+  "description": "Personal AI assistant and floating orb companion for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
